@@ -29,7 +29,7 @@ const mark=q('.dec-mark');if(mark&&q('#songbook .clarity-songbook__inside')){mar
 const film=(key,title,caption,reel)=>'<a id="film-'+key+'" class="dec-take" href="'+open+reel+'/" target="_blank" rel="noopener noreferrer" aria-label="'+title+' · '+caption+' – Reel auf Instagram ansehen"><span class="dec-still"><img src="'+media+key+'.webp" alt=""><i aria-hidden="true"></i></span><span class="dec-take-copy"><strong>'+title+'</strong><small>'+caption+'</small></span></a>';
 q('.dec-print').outerHTML='<div class="dec-sessions"><p class="dec-takes-label">Reels auf Instagram</p>'+film('hangtime','Open Mic Sri Lanka','Live im Hangtime','DgdZkN3N7qn')+film('ashram','Im Ashram','Gemeinsame Session','DgdRUjgtPgN')+'</div>';
 const lamp=q('.dec-portrait img');if(lamp)lamp.src=media+'laterne.webp?v=stoff-2';
-q('#living-charge .pv-thoughts__intro')?.insertAdjacentHTML('afterend','<figure class="dec-meeting" id="strandbegegnung"><img loading="lazy" src="'+media+'begegnung.webp?v=stoff-2" alt="Zwei Menschen stehen einander am Strand mit gefalteten Händen gegenüber"><figcaption>Am Meer · Sri Lanka</figcaption></figure>');
+q('#living-charge .pv-thoughts__windows')?.insertAdjacentHTML('afterend','<figure class="dec-shore-note"><img loading="lazy" src="'+media+'begegnung.webp?v=stoff-2" width="935" height="1210" alt="Zwei Menschen stehen einander am Ufer mit gefalteten Händen gegenüber."><figcaption>Eine Begegnung am Meer · Sri Lanka</figcaption></figure>');
 // Reuse the working track explorer, booking links and forms; compose one reading order.
 const music=q('#music'), tracks=q('.pv-tracklist'), actions=q('#music .pv-actions'), listen=q('#watch .pv-social-video-links a'), releases=document.createElement('div');
 hero.after(releases);releases.className='dec-records';
@@ -50,7 +50,8 @@ html('#pv-thoughts-title','Lebende Ladung');
 html('#living-charge .pv-thoughts__intro .pv-kicker','Living Charge');
 html('#pv-thoughts-title + p','Auch ein leises Zeichen kann durchdringen. Öffne eines der vier Zeichen.');
 q('#living-charge .pv-studio-draft-label')?.remove();
-if(well){const photo=well.querySelector('a>img');if(photo){photo.parentElement.replaceWith(photo);photo.className='dec-well-sea'}well.classList.add('dec-well-chapter')}
+q('#living-charge')?.classList.add('dec-signs-spread');
+if(well){well.querySelector('a>img')?.parentElement.remove();well.classList.add('dec-well-pause');const lead=well.querySelector('div'),text=lead.querySelector('p:not(.dec-eyebrow)'),action=lead.querySelector('a');const note=document.createElement('div');note.className='dec-well-note';note.append(text,action);well.append(note)}
 // The two live takes sit inside the photograph, not in a separate feed.
 const sessions=hero.querySelector('.dec-sessions');
 if(lamp&&sessions&&portrait){
@@ -60,5 +61,7 @@ if(lamp&&sessions&&portrait){
  hero.querySelector('.dec-intro').before(sessions);sessions.classList.add('dec-live-takes');sessions.setAttribute('role','group');sessions.setAttribute('aria-label','Live-Aufnahmen auf Instagram');
 }
 q('.site-footer .footer-brand + p:not(.pv-footer-signature)')?.remove();
+const supportAction=q('#support a[href$="support.html"]');if(supportAction){supportAction.href='https://prayzvibes.bandcamp.com/album/prayzvibes-transience';supportAction.textContent='Transience auf Bandcamp unterstützen'}
+q('#epk .pv-professional__intro .pv-actions')?.insertAdjacentHTML('beforeend',link('/downloads/PRAYZVIBES-One-Sheet-2026-09.pdf','Kurzprofil als PDF · Englisch'));
 
 });

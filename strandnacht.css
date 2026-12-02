@@ -148,3 +148,20 @@ html.pv-dec body #main-content #living-charge details.pv-thought>summary>b{grid-
 html.pv-dec body #main-content #live-preview .pv-native-film:has(video:paused):not(:fullscreen){mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent),linear-gradient(0deg,transparent,#000 10%,#000 92%,transparent);mask-composite:intersect}
 @media(max-width:840px){html.pv-dec body[data-page=home] #main-content>section.dec-well.dec-well-chapter{padding-block-start:clamp(215px,62vw,340px)!important}.pv-dec body #main-content>.dec-well.dec-well-chapter>div{color:#f6e9d4;text-shadow:0 1px 8px #141612}}
 html.pv-dec body #main-content>.dec-well.dec-well-chapter>img.dec-well-sea{margin:0!important}
+/* A spread of four signs, followed by a short, photo-free invitation. */
+html.pv-dec body #main-content #living-charge.dec-signs-spread{display:grid!important;grid-template-columns:minmax(0,.85fr) minmax(0,1fr)!important;align-items:start!important;gap:clamp(36px,7vw,116px)!important;background:radial-gradient(ellipse at 5% 25%,#342f22,transparent 66%),#21251d!important}
+html.pv-dec body #main-content #living-charge.dec-signs-spread .pv-thoughts__intro{grid-area:1/1!important;align-self:start!important;width:100%!important;max-width:32ch!important;padding-top:.75rem!important}
+html.pv-dec body #main-content #living-charge.dec-signs-spread .pv-thoughts__windows{grid-area:1/2!important;width:100%!important;max-width:35rem!important;margin:0!important}
+html.pv-dec body #main-content #living-charge .dec-listening-note{display:flex;align-items:flex-end;gap:16px;margin:1.25rem 0;max-width:24rem;background:none;border:0}
+html.pv-dec body #main-content #living-charge .dec-listening-note img{display:block;width:clamp(100px,11vw,155px);height:auto;max-height:none;mask-image:linear-gradient(0deg,transparent,#000 5%,#000 95%,transparent)}
+html.pv-dec body #main-content #living-charge .dec-listening-note figcaption{font:italic 1rem/1.4 Georgia,serif;color:#dfc6a2;background:transparent}
+html.pv-dec body #main-content>section.dec-well.dec-well-pause{display:grid!important;grid-template-columns:minmax(0,.85fr) minmax(0,1fr)!important;gap:clamp(36px,7vw,116px)!important;align-items:baseline;min-height:0!important;padding-block:clamp(45px,6vw,80px)!important;background:linear-gradient(155deg,#21251d,#322f24 55%,#2b2a20)!important}
+.dec-well-pause .dec-well-note{max-width:43ch}.dec-well-pause .dec-well-note p{margin:0 0 .6em}
+@media(max-width:740px){html.pv-dec body #main-content #living-charge.dec-signs-spread,html.pv-dec body #main-content>section.dec-well.dec-well-pause{grid-template-columns:minmax(0,1fr)!important;gap:16px!important}html.pv-dec body #main-content #living-charge.dec-signs-spread .pv-thoughts__windows{grid-area:2/1!important}.dec-well-pause h2{margin:.12em 0}}
+html.pv-dec body #main-content #living-charge.dec-signs-spread{grid-template-columns:minmax(0,1fr) minmax(0,.82fr)!important;gap:1rem clamp(32px,6vw,90px)!important}
+html.pv-dec body #main-content #living-charge.dec-signs-spread .pv-thoughts__intro{max-width:44ch!important}
+html.pv-dec body #main-content #living-charge.dec-signs-spread .pv-thoughts__windows{grid-area:2/1!important}
+html.pv-dec body #main-content #living-charge figure.dec-shore-note{grid-area:1/2/3/3;align-self:center;justify-self:center;width:clamp(230px,24vw,328px);max-width:100%;margin:0;background:none;padding:0;border:0;box-shadow:none}
+html.pv-dec body #main-content #living-charge .dec-shore-note img{display:block;width:100%;height:auto;mask-image:linear-gradient(to right,transparent,#000 6%,#000 94%,transparent),linear-gradient(to bottom,transparent,#000 5%,#000 95%,transparent);mask-composite:intersect}
+html.pv-dec body #main-content #living-charge .dec-shore-note figcaption{position:static;font:italic 1rem/1.4 Georgia,serif;color:#e3cdae;background:none;margin:.6rem 0 0;text-align:center}
+@media(max-width:740px){html.pv-dec body #main-content #living-charge.dec-signs-spread{grid-template-columns:minmax(0,1fr)!important}html.pv-dec body #main-content #living-charge figure.dec-shore-note{grid-area:3/1;width:min(100%,260px);margin:.5rem 0 0}}
