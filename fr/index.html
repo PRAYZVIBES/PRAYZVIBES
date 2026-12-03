@@ -191,7 +191,7 @@
 </script>
 <link href="/atelier-v32-foundation.css?v=31" rel="stylesheet"/><link href="/atelier-v32.css?v=32" rel="stylesheet"/><link href="/atelier-v32-interactions.css?v=32" rel="stylesheet"/><link href="/atelier-v33.css?v=33" rel="stylesheet"/><link href="/atelier-v33-composition.css?v=33" rel="stylesheet"/><link href="/atelier-v33-cord.css?v=33" rel="stylesheet"/><link href="/atelier-v34-study.css?v=34" rel="stylesheet"/><link href="/atelier-photographic.css?v=20260924" rel="stylesheet"/><link rel="stylesheet" href="/atelier-first-flights.css?v=20260924">
 <link rel="stylesheet" href="/atelier-newsletter-gift.css?v=20260924"/>
-<link rel="stylesheet" href="/atelier-refinement.css?v=20260924-refined"/><link rel="stylesheet" href="/atelier-clarity.css?v=20260928-atelier-clarity"/><script src="/atelier-clarity.js?v=20260928-atelier-clarity" defer></script><link rel="stylesheet" href="/atelier-finesse.css?v=20261001-atelier-material"><link rel="stylesheet" href="/atelier-eden.css?v=20261029-eden"><link rel="stylesheet" href="/atelier-thailand.css?v=20261105-mystery2"><script defer src="/atelier-finesse.js?v=20261001-atelier-material"></script></head>
+<link rel="stylesheet" href="/atelier-refinement.css?v=20260924-refined"/><link rel="stylesheet" href="/atelier-clarity.css?v=20260928-atelier-clarity"/><script src="/atelier-clarity.js?v=20260928-atelier-clarity" defer></script><link rel="stylesheet" href="/atelier-finesse.css?v=20261001-atelier-material"><link rel="stylesheet" href="/atelier-eden.css?v=20261029-eden"><link rel="stylesheet" href="/atelier-thailand.css?v=20261105-mystery2"><script defer src="/atelier-finesse.js?v=20261001-atelier-material"></script><link rel="stylesheet" href="/strandnacht.css?v=1"></head>
 <body class="pv-world pv-study pv-v32 pv-v33 pv-v34" data-page="home" data-site-language="fr">
 <a class="skip-link" href="#main-content">Aller au contenu</a>
 <header class="site-header" data-header="">
@@ -605,5 +605,5 @@ new MutationObserver(schedule).observe(track,{attributes:true,attributeFilter:['
  margins.forEach(([sel,text],i)=>{const caption=document.querySelector(sel+' figcaption');if(!caption||caption.querySelector('.av-print-margin'))return;const mark=document.createElement('span');mark.className='av-print-margin';mark.setAttribute('aria-hidden','true');const words=document.createElement('span');words.textContent=text;mark.append(words);const ns='http://www.w3.org/2000/svg',sig=document.createElementNS(ns,'svg');sig.setAttribute('viewBox','0 0 26 14');const path=document.createElementNS(ns,'path');path.setAttribute('d',i%2?'M1 10 Q6 3 8 7 Q10 12 13 7 Q16 2 20 8 M16 11 L25 9':'M1 9 C4 2 10 3 10 8 C10 13 3 12 5 5 M11 9 Q15 12 18 5 M18 11 L25 9');sig.append(path);mark.append(sig);caption.append(mark);});
  };if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();})();
 </script>
-</body>
+<script src="/strandnacht-fr.js?v=1"></script></body>
 </html>
