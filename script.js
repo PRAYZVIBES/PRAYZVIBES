@@ -28,7 +28,8 @@
   const preferredLanguage = getStoredLanguage() || getBrowserLanguage();
   const preferredLink = document.querySelector(`[data-language-choice="${preferredLanguage}"]`);
   const normalizedPathname = window.location.pathname.replace(/\/+$/, "") || "/";
-  const isDefaultEntry = normalizedPathname === "/" || normalizedPathname === "/index.html";
+  // The bare domain negotiates language; the explicit English URL is shareable.
+  const isDefaultEntry = normalizedPathname === "/";
   if (isDefaultEntry && preferredLanguage !== currentLanguage && preferredLink instanceof HTMLAnchorElement) {
     const destination = new URL(preferredLink.href, window.location.href);
     destination.search = window.location.search;
